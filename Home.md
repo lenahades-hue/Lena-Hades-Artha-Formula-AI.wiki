@@ -13,7 +13,7 @@ Welcome to the official documentation wiki for **Lena Hades' Artha Formula** (*P
 ---
 
 ## Repository & Documentation Map
-* **Main Repository:** [Lena-Hades-Artha-Formula-AI](https://github.com)
+* * **Main Repository:** [Lena-Hades-Artha-Formula-AI](https://github.com)
 * **Preprint / Archive:** Zenodo Record (`25503899`) — *Lena Hades Artha Formula*
 * **Theory & Manifestos:** Philosophical background (2003–2005) and conceptual framework
 * **PyTorch Implementation:** Mathematical formulation, parameters, and usage examples for `ArthaLoss`
